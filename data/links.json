@@ -1,5 +1,14 @@
 [
   {
+    "name": "五子棋",
+    "url": "https://gomoku-367.pages.dev/",
+    "desc": "",
+    "icon": "",
+    "published": true,
+    "order": 0,
+    "id": "link-mxbanqlz"
+  },
+  {
     "name": "GitHub数字华容道",
     "url": "https://zhangyifei12.github.io/number-klotski/",
     "desc": "",
