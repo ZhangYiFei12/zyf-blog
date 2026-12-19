@@ -29,6 +29,10 @@
 /robots.txt
   Cache-Control: public, max-age=0, must-revalidate
 
+# 版本检查文件（软件自动更新用）：绝不缓存，发布后立即生效
+/version.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
 # HTML 页面不缓存（保证更新即时生效）
 /*.html
   Cache-Control: public, max-age=0, must-revalidate

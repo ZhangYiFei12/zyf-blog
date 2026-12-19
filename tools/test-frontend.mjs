@@ -316,6 +316,7 @@ await test("sw.js 不被长期缓存（_headers 规则）", () => {
   const h = rd("_headers");
   assert(/\/sw\.js[\s\S]{0,120}no-cache/.test(h), "_headers 缺少 /sw.js 不缓存规则");
   assert(/\/manifest\.json/.test(h), "_headers 缺少 manifest 规则");
+  assert(/\/version\.json[\s\S]{0,120}no-store/.test(h), "_headers 缺少 /version.json 不缓存规则（软件自动更新依赖）");
 });
 
 await test("搜索页结构完备（输入框 / 结果容器 / 键盘提示）", () => {
