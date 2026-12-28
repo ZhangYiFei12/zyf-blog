@@ -207,6 +207,32 @@ body::after {
   z-index: 0;
 }
 
+/* ---- 首页背景大字（装饰水印） ----
+   position:fixed + z-index:-1：画在页面底色之上、所有内容之下，
+   不拦截交互（pointer-events:none）、不进无障碍树（aria-hidden）。
+   字号用 clamp 自适应：窄屏也不会横向溢出（white-space:nowrap + overflow:hidden）。 */
+.bg-slogan {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  font-weight: 900;
+  font-size: clamp(2rem, 10.5vw, 8.5rem);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: var(--text);
+  opacity: 0.07;
+}
+
+[data-theme="light"] .bg-slogan {
+  opacity: 0.06;
+}
+
 /* ---- 滚动条 ---- */
 ::-webkit-scrollbar {
   width: 8px;
@@ -2327,7 +2353,7 @@ mark {
   .share-row, .related, .comments, .post-nav, .toc,
   .copy-btn, .theme-toggle, .nav-search, .nav-toggle,
   .particles, #particles, .lightbox, .main-toast,
-  body::before, body::after { display: none !important; }
+  .bg-slogan, body::before, body::after { display: none !important; }
 
   html, body {
     background: #fff !important;

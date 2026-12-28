@@ -4,7 +4,7 @@
    ============================================================ */
 
 /* 静态资源版本：改 CSS/JS 后同步递增（资源走 immutable 缓存） */
-export const ASSET_VER = { css: "33", js: "28" };
+export const ASSET_VER = { css: "34", js: "28" };
 
 /* ---------- Front Matter 解析 ---------- */
 export function parseFrontMatter(raw) {
