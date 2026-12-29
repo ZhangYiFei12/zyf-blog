@@ -1,5 +1,17 @@
 [
   {
+    "title": "值日助手",
+    "year": "2026",
+    "description": "一款轻量、离线的班级值日管理桌面工具。自动轮换值日小组、实时显示今天谁值日，支持月历视图、悬浮窗、倒数日、一键导出，让班级值日安排省心又公平。",
+    "tags": [],
+    "featured": false,
+    "published": true,
+    "url": "https://gitee.com/zhangyifei2026/duty-board/releases",
+    "previewUrl": "",
+    "sourceUrl": "https://gitee.com/zhangyifei2026/duty-board/releases",
+    "id": "值日助手"
+  },
+  {
     "title": "桌面课件整理助手",
     "year": "2026",
     "description": "Windows 桌面课件管理软件，基于 Python 3.12 + PySide6 + SQLite FTS5 构建，支持全格式课件导入、全文检索、学科自动识别、标签分类、一键归档等完整工作流。",
