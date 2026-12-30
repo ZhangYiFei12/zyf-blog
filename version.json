@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "url": "https://gitee.com/zhangyifei2026/duty-board/releases/download/v1.5.2-c4/班级值日小助手-安装程序-v1.5.2-c4.exe",
+  "version": "1.5.3",
+  "url": "https://gitee.com/zhangyifei2026/duty-board/releases/download/v1.5.3/班级值日小助手-安装程序-v1.5.3.exe",
   "notes": "1. 修复月视图值日格子不显示小组名\n2. 检查更新时显示下载进度",
   "mandatory": false
 }
